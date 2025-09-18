@@ -1,0 +1,40 @@
+{
+  "models_comparison": [
+    {
+      "Modelo": "Regresi\u00f3n Log\u00edstica",
+      "Accuracy": 0.7988826815642458,
+      "Precision": 0.7894736842105263,
+      "Recall": 0.6521739130434783,
+      "F1-Score": 0.7142857142857143,
+      "AUC-ROC": 0.8624505928853755
+    },
+    {
+      "Modelo": "Random Forest",
+      "Accuracy": 0.8212290502793296,
+      "Precision": 0.8245614035087719,
+      "Recall": 0.6811594202898551,
+      "F1-Score": 0.746031746031746,
+      "AUC-ROC": 0.8495388669301713
+    },
+    {
+      "Modelo": "Red Neuronal",
+      "Accuracy": 0.8324022346368715,
+      "Precision": 0.8095238095238095,
+      "Recall": 0.7391304347826086,
+      "F1-Score": 0.7727272727272727,
+      "AUC-ROC": 0.8698287220026351
+    }
+  ],
+  "best_model": "Red Neuronal",
+  "timestamp": "2025-09-09T00:26:42.913400",
+  "dataset_info": {
+    "total_samples": 891,
+    "train_samples": 712,
+    "test_samples": 179,
+    "features_count": 15,
+    "class_distribution": {
+      "no_survived": 549,
+      "survived": 342
+    }
+  }
+}
